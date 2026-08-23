@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SimpleTracker — Privacy Policy</title>
+  <style>
+    :root {
+      --primary:   #1a73e8;
+      --primary-dk:#1557b0;
+      --surface:   #ffffff;
+      --bg:        #f8f9fa;
+      --border:    #e0e0e0;
+      --text:      #202124;
+      --muted:     #5f6368;
+      --accent:    #e8f0fe;
+      --warn-bg:   #fce8e6;
+      --warn-text: #c5221f;
+      --ok-bg:     #e6f4ea;
+      --ok-text:   #137333;
+      --radius:    12px;
+      --shadow:    0 1px 6px rgba(0,0,0,.10);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Google Sans', Roboto, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      font-size: 15px;
+    }
+
+    /* ── Header ── */
+    header {
+      background: linear-gradient(135deg, var(--primary) 0%, #0d47a1 100%);
+      color: #fff;
+      padding: 48px 24px 36px;
+      text-align: center;
+    }
+    header .app-icon {
+      font-size: 48px;
+      margin-bottom: 12px;
+    }
+    header h1 {
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: -.3px;
+    }
+    header p.subtitle {
+      margin-top: 8px;
+      font-size: 14px;
+      opacity: .85;
+    }
+    header .meta-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      justify-content: center;
+      margin-top: 20px;
+    }
+    header .chip {
+      background: rgba(255,255,255,.18);
+      border: 1px solid rgba(255,255,255,.30);
+      border-radius: 20px;
+      padding: 4px 14px;
+      font-size: 13px;
+    }
+
+    /* ── Layout ── */
+    main {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+
+    /* ── TOC ── */
+    .toc {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px 24px;
+      margin-bottom: 32px;
+      box-shadow: var(--shadow);
+    }
+    .toc h2 {
+      font-size: 14px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .6px;
+      color: var(--muted);
+      margin-bottom: 12px;
+    }
+    .toc ol {
+      padding-left: 20px;
+      columns: 2;
+      column-gap: 24px;
+    }
+    .toc li { margin-bottom: 6px; }
+    .toc a {
+      color: var(--primary);
+      text-decoration: none;
+      font-size: 14px;
+    }
+    .toc a:hover { text-decoration: underline; }
+    @media (max-width: 540px) { .toc ol { columns: 1; } }
+
+    /* ── Section card ── */
+    .section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px 28px 24px;
+      margin-bottom: 24px;
+      box-shadow: var(--shadow);
+      scroll-margin-top: 80px;
+    }
+
+    .section-title {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 16px;
+      padding-bottom: 12px;
+      border-bottom: 2px solid var(--accent);
+    }
+    .section-title .icon {
+      font-size: 22px;
+      flex-shrink: 0;
+    }
+    .section-title h2 {
+      font-size: 19px;
+      font-weight: 700;
+      color: var(--primary-dk);
+    }
+
+    p { margin-bottom: 12px; }
+    p:last-child { margin-bottom: 0; }
+
+    /* ── Tables ── */
+    .table-wrap { overflow-x: auto; margin: 16px 0; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+    }
+    thead tr {
+      background: var(--primary);
+      color: #fff;
+    }
+    thead th {
+      padding: 10px 14px;
+      text-align: left;
+      font-weight: 600;
+    }
+    tbody tr:nth-child(odd) { background: var(--bg); }
+    tbody tr:nth-child(even) { background: var(--surface); }
+    tbody td {
+      padding: 9px 14px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    /* ── Callout boxes ── */
+    .callout {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      border-radius: 8px;
+      padding: 14px 16px;
+      margin: 16px 0;
+      font-size: 14px;
+    }
+    .callout-icon { font-size: 20px; flex-shrink: 0; }
+    .callout.ok   { background: var(--ok-bg);   color: var(--ok-text); border-left: 4px solid #137333; }
+    .callout.warn { background: var(--warn-bg); color: var(--warn-text); border-left: 4px solid #c5221f; }
+    .callout.info { background: var(--accent);  color: var(--primary-dk); border-left: 4px solid var(--primary); }
+
+    /* ── Contact block ── */
+    .contact-box {
+      background: linear-gradient(135deg, #e8f0fe, #d2e3fc);
+      border: 1px solid #aecbfa;
+      border-radius: var(--radius);
+      padding: 20px 24px;
+      margin-top: 12px;
+    }
+    .contact-box p { margin-bottom: 6px; font-size: 15px; }
+    .contact-box a { color: var(--primary); font-weight: 600; }
+
+    /* ── Footer ── */
+    footer {
+      text-align: center;
+      padding: 24px;
+      font-size: 13px;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      margin-top: 8px;
+    }
+
+    /* ── Misc ── */
+    strong { font-weight: 600; }
+    ul { padding-left: 20px; margin: 8px 0 12px; }
+    li { margin-bottom: 4px; }
+    a { color: var(--primary); }
+    code {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      padding: 1px 6px;
+      font-size: 13px;
+      font-family: monospace;
+    }
+  </style>
+</head>
+<body>
+
+<!-- ═══════════ HEADER ═══════════ -->
+<header>
+  <div class="app-icon">🥗</div>
+  <h1>SimpleTracker Privacy Policy</h1>
+  <p class="subtitle">AI Macro &amp; Calorie Tracker</p>
+  <div class="meta-chips">
+    <span class="chip">📅 Effective: August 23, 2026</span>
+    <span class="chip">👤 Developer: Takladuck</span>
+    <span class="chip">📧 developer.takladuck@gmail.com</span>
+    <span class="chip">🔞 Audience: 18+</span>
+  </div>
+</header>
+
+<!-- ═══════════ MAIN ═══════════ -->
+<main>
+
+  <!-- Table of Contents -->
+  <div class="toc">
+    <h2>📋 Table of Contents</h2>
+    <ol>
+      <li><a href="#overview">Overview</a></li>
+      <li><a href="#collection">Information We Collect</a></li>
+      <li><a href="#usage">How We Use Your Data</a></li>
+      <li><a href="#sharing">Third-Party Services &amp; Sharing</a></li>
+      <li><a href="#retention">Data Retention</a></li>
+      <li><a href="#security">Storage &amp; Security</a></li>
+      <li><a href="#advertising">Advertising</a></li>
+      <li><a href="#purchases">In-App Purchases</a></li>
+      <li><a href="#children">Children's Privacy</a></li>
+      <li><a href="#rights">Your Rights &amp; Data Deletion</a></li>
+      <li><a href="#ccpa">California Privacy (CCPA)</a></li>
+      <li><a href="#gdpr">European Users (GDPR)</a></li>
+      <li><a href="#changes">Changes to This Policy</a></li>
+      <li><a href="#contact">Contact Us</a></li>
+    </ol>
+  </div>
+
+  <!-- 1. Overview -->
+  <div class="section" id="overview">
+    <div class="section-title">
+      <span class="icon">📖</span>
+      <h2>1. Overview</h2>
+    </div>
+    <p>SimpleTracker ("we", "our", or "us") respects your privacy. This Privacy Policy explains what data SimpleTracker collects, why it is collected, how it is processed, who it is shared with, how long it is retained, and the rights you have over your data.</p>
+    <p>By using SimpleTracker, you agree to the data practices described in this policy. If you do not agree, please do not use the app.</p>
+  </div>
+
+  <!-- 2. Information We Collect -->
+  <div class="section" id="collection">
+    <div class="section-title">
+      <span class="icon">📦</span>
+      <h2>2. Information We Collect</h2>
+    </div>
+
+    <h3 style="font-size:15px;font-weight:700;margin:0 0 10px;color:#3c4043;">2.1 Data You Provide Directly</h3>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Data Type</th><th>What It Is</th><th>When Collected</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Voice Recordings</strong></td><td>Short audio clips describing a meal (e.g. "two eggs and toast")</td><td>Only when using the AI Voice Meal Logging feature</td></tr>
+          <tr><td><strong>Text Input</strong></td><td>A typed description of a meal</td><td>Only when using the AI Text Meal Logging feature</td></tr>
+          <tr><td><strong>Meal &amp; Macro Logs</strong></td><td>Calories, protein, carbohydrates, fat, food description, and timestamp</td><td>Whenever you log a meal manually or via AI</td></tr>
+          <tr><td><strong>Daily Goals</strong></td><td>Your custom calorie and macro targets</td><td>When you set or update goals in the Goals screen</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 style="font-size:15px;font-weight:700;margin:16px 0 10px;color:#3c4043;">2.2 Data Collected Automatically</h3>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Data Type</th><th>What It Is</th><th>Source</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Anonymous Device ID (UUID)</strong></td><td>A randomly generated identifier unique to your app install — NOT linked to your name, email, or Google account</td><td>Generated locally on first launch</td></tr>
+          <tr><td><strong>AI Credit Balance</strong></td><td>Number of free AI logging credits remaining</td><td>Our backend server (Cloudflare KV), keyed to your anonymous Device ID</td></tr>
+          <tr><td><strong>Subscription Status</strong></td><td>Free or Pro plan and subscription expiry date</td><td>Managed by RevenueCat via your Google Play account</td></tr>
+          <tr><td><strong>Advertising ID</strong></td><td>Google's resettable advertising identifier (GAID/AAID)</td><td>Google Mobile Ads SDK (AdMob) when rewarded ads are shown</td></tr>
+          <tr><td><strong>App Performance &amp; Diagnostics</strong></td><td>Crash reports and performance metrics</td><td>Google Mobile Ads SDK (automatic)</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 style="font-size:15px;font-weight:700;margin:16px 0 10px;color:#3c4043;">2.3 Data Collected with Your Permission (Optional)</h3>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Data Type</th><th>What It Is</th><th>When Collected</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Google Account (Email / User ID)</strong></td><td>Your Google identity to authorise Google Drive access</td><td>Only if you enable Google Drive Backup in Settings</td></tr>
+          <tr><td><strong>Google Drive Backup File</strong></td><td>An export of your meal logs in your private app data folder on Drive</td><td>Only when you manually initiate a backup or restore</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- 3. How We Use Your Data -->
+  <div class="section" id="usage">
+    <div class="section-title">
+      <span class="icon">⚙️</span>
+      <h2>3. How We Use Your Data</h2>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Data</th><th>Purpose</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Voice recordings &amp; text input</strong></td><td>Sent to our AI backend (Cloudflare Worker + OpenAI API) to transcribe speech and extract macro estimates. The temporary local audio file is deleted after transcription (within ~60 seconds).</td></tr>
+          <tr><td><strong>Anonymous Device ID</strong></td><td>Tracks free AI credit balance, enforces daily usage caps, and links rewarded ad completions to your account — entirely anonymously.</td></tr>
+          <tr><td><strong>Subscription status</strong></td><td>Determines whether to show ads, apply usage caps, and whether to unlock Pro features.</td></tr>
+          <tr><td><strong>Advertising ID</strong></td><td>Used by Google AdMob to serve and verify rewarded ads. You can reset this ID anytime in Android Settings → Google → Ads.</td></tr>
+          <tr><td><strong>Google Account</strong></td><td>Used exclusively to authenticate Google Drive OAuth and to write/read a backup file in your private <code>appDataFolder</code>. Your email is never stored on our servers.</td></tr>
+          <tr><td><strong>Crash logs / Diagnostics</strong></td><td>Used by Google to ensure ad rendering stability. We do not access individual crash reports.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- 4. Third-Party Services -->
+  <div class="section" id="sharing">
+    <div class="section-title">
+      <span class="icon">🤝</span>
+      <h2>4. Third-Party Services &amp; Data Sharing</h2>
+    </div>
+    <p>SimpleTracker uses the following third-party services. Each has its own privacy policy.</p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Service</th><th>Provider</th><th>Data Shared</th><th>Purpose</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>OpenAI API</strong></td><td>OpenAI, L.L.C.</td><td>Voice transcription text</td><td>Extract macro info from meal descriptions — <a href="https://openai.com/privacy" target="_blank">Privacy Policy</a></td></tr>
+          <tr><td><strong>Cloudflare Workers &amp; KV</strong></td><td>Cloudflare, Inc.</td><td>Anonymous Device ID, credit balance, subscription status</td><td>Backend API hosting &amp; data storage — <a href="https://www.cloudflare.com/privacypolicy/" target="_blank">Privacy Policy</a></td></tr>
+          <tr><td><strong>RevenueCat</strong></td><td>RevenueCat, Inc.</td><td>Anonymous App User ID, subscription events</td><td>Subscription management — <a href="https://www.revenuecat.com/privacy" target="_blank">Privacy Policy</a></td></tr>
+          <tr><td><strong>Google AdMob</strong></td><td>Google LLC</td><td>Advertising ID, app performance data</td><td>Rewarded video ads &amp; credit verification — <a href="https://policies.google.com/privacy" target="_blank">Privacy Policy</a></td></tr>
+          <tr><td><strong>Google Play Billing</strong></td><td>Google LLC</td><td>Purchase history (Pro subscription)</td><td>In-app purchase processing — <a href="https://policies.google.com/privacy" target="_blank">Privacy Policy</a></td></tr>
+          <tr><td><strong>Google Drive API</strong></td><td>Google LLC</td><td>Google Account identity, backup file</td><td>Optional cloud backup — <a href="https://policies.google.com/privacy" target="_blank">Privacy Policy</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="callout ok">
+      <span class="callout-icon">✅</span>
+      <div><strong>We do not sell your personal data to any third party, ever.</strong></div>
+    </div>
+    <div class="callout ok">
+      <span class="callout-icon">✅</span>
+      <div><strong>We do not share your data with third-party advertisers</strong> beyond what the Google AdMob SDK collects for ad serving and fraud prevention.</div>
+    </div>
+  </div>
+
+  <!-- 5. Data Retention -->
+  <div class="section" id="retention">
+    <div class="section-title">
+      <span class="icon">🗂️</span>
+      <h2>5. Data Retention</h2>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Data</th><th>Retention Period</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Voice recordings (local temp file)</strong></td><td>Deleted immediately after transcription (typically within 60 seconds)</td></tr>
+          <tr><td><strong>Transcription text (OpenAI)</strong></td><td>Processed and discarded per OpenAI's API data retention policy (not used to train models under the API agreement)</td></tr>
+          <tr><td><strong>Meal logs, goals, settings</strong></td><td>Stored locally on your device for as long as you use the app. Deleted when you uninstall or clear app data.</td></tr>
+          <tr><td><strong>Anonymous Device ID &amp; credit balance (Cloudflare KV)</strong></td><td>Retained until you request deletion via email. No automatic expiry.</td></tr>
+          <tr><td><strong>Subscription status (RevenueCat)</strong></td><td>Retained per RevenueCat's retention policy, linked only to your anonymous App User ID.</td></tr>
+          <tr><td><strong>Google Drive backup file</strong></td><td>Stored in your personal Google Drive until you delete it manually or revoke Drive access.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- 6. Storage & Security -->
+  <div class="section" id="security">
+    <div class="section-title">
+      <span class="icon">🔒</span>
+      <h2>6. Data Storage &amp; Security</h2>
+    </div>
+    <ul>
+      <li>All network communication uses <strong>HTTPS / TLS 1.2 or higher</strong> encryption in transit — to our backend, OpenAI, RevenueCat, AdMob, and Google Drive.</li>
+      <li>Meal logs are stored in an <strong>on-device Room (SQLite) database</strong> and are never sent to any server unless you explicitly enable Google Drive Backup.</li>
+      <li>Your anonymous Device ID is stored in <strong>Cloudflare's globally distributed KV infrastructure</strong> and is not linked to any personally identifiable information.</li>
+      <li>We do not store voice recordings or raw audio on any server. Audio is streamed to OpenAI's transcription API and the local file is deleted immediately afterward.</li>
+    </ul>
+  </div>
+
+  <!-- 7. Advertising -->
+  <div class="section" id="advertising">
+    <div class="section-title">
+      <span class="icon">📺</span>
+      <h2>7. Advertising</h2>
+    </div>
+    <p>SimpleTracker displays <strong>rewarded video ads</strong> provided by <strong>Google AdMob</strong>. Watching a rewarded ad is completely optional and grants additional AI logging credits.</p>
+    <ul>
+      <li>AdMob may use your <strong>Advertising ID</strong> to serve relevant ads.</li>
+      <li>You can <strong>opt out of personalised advertising</strong>: Android Settings → Google → Ads → Opt out of Ads Personalisation.</li>
+      <li>You can <strong>reset your Advertising ID</strong> at any time in the same menu.</li>
+      <li>No health or fitness data is ever shared with AdMob or any advertising network.</li>
+    </ul>
+    <div class="callout info">
+      <span class="callout-icon">ℹ️</span>
+      <div>To opt out of personalised ads: <strong>Android Settings → Google → Ads → Opt out of Ads Personalisation</strong></div>
+    </div>
+  </div>
+
+  <!-- 8. In-App Purchases -->
+  <div class="section" id="purchases">
+    <div class="section-title">
+      <span class="icon">💳</span>
+      <h2>8. In-App Purchases (Pro Subscription)</h2>
+    </div>
+    <p>SimpleTracker offers a <strong>Pro subscription</strong> processed entirely through <strong>Google Play Billing</strong>. We do not directly collect, store, or process your payment card details. All billing is handled by Google.</p>
+    <p>Subscription management (cancellation, refunds) is available in the <strong>Google Play Store</strong> under your account subscriptions.</p>
+  </div>
+
+  <!-- 9. Children's Privacy -->
+  <div class="section" id="children">
+    <div class="section-title">
+      <span class="icon">🔞</span>
+      <h2>9. Children's Privacy</h2>
+    </div>
+    <div class="callout warn">
+      <span class="callout-icon">⚠️</span>
+      <div><strong>SimpleTracker is designed for users aged 18 and older.</strong> We do not knowingly collect any personal data from children under 13 years of age.</div>
+    </div>
+    <p>If you believe a child under 13 has provided data through this app, please contact us immediately at <a href="mailto:developer.takladuck@gmail.com">developer.takladuck@gmail.com</a> and we will delete it promptly.</p>
+  </div>
+
+  <!-- 10. Your Rights -->
+  <div class="section" id="rights">
+    <div class="section-title">
+      <span class="icon">⚖️</span>
+      <h2>10. Your Rights &amp; Data Deletion</h2>
+    </div>
+    <p>Depending on your location, you may have the right to:</p>
+    <ul>
+      <li><strong>Access</strong> the data we hold about you</li>
+      <li><strong>Correct</strong> inaccurate data</li>
+      <li><strong>Delete</strong> your data (right to erasure)</li>
+      <li><strong>Object</strong> to data processing</li>
+      <li><strong>Data portability</strong></li>
+    </ul>
+    <div class="contact-box">
+      <p>📧 <strong>To request deletion of your anonymous Device ID and associated backend data, email:</strong></p>
+      <p><a href="mailto:developer.takladuck@gmail.com">developer.takladuck@gmail.com</a></p>
+      <p style="margin-top:8px;font-size:13px;color:#5f6368;">We will respond within 30 days. For Google Drive data, revoke access via your <a href="https://myaccount.google.com/permissions" target="_blank">Google Account permissions page</a>.</p>
+    </div>
+  </div>
+
+  <!-- 11. CCPA -->
+  <div class="section" id="ccpa">
+    <div class="section-title">
+      <span class="icon">🇺🇸</span>
+      <h2>11. California Privacy Rights (CCPA)</h2>
+    </div>
+    <p>If you are a California resident, you have the right to know what personal information we collect, the right to delete your personal information, and the right to opt out of the sale of personal information.</p>
+    <div class="callout ok">
+      <span class="callout-icon">✅</span>
+      <div><strong>We do not sell personal information.</strong></div>
+    </div>
+    <p>To exercise your rights, contact us at <a href="mailto:developer.takladuck@gmail.com">developer.takladuck@gmail.com</a>.</p>
+  </div>
+
+  <!-- 12. GDPR -->
+  <div class="section" id="gdpr">
+    <div class="section-title">
+      <span class="icon">🇪🇺</span>
+      <h2>12. European Users (GDPR)</h2>
+    </div>
+    <p>If you are located in the European Economic Area (EEA) or the United Kingdom, the legal bases for our processing of your personal data are:</p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Processing Activity</th><th>Legal Basis</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>AI Voice/Text logging</td><td><strong>Legitimate interest</strong> — providing the core service you opted to use</td></tr>
+          <tr><td>Anonymous Device ID &amp; credits</td><td><strong>Legitimate interest</strong> — service operation and fair-use enforcement</td></tr>
+          <tr><td>RevenueCat subscription</td><td><strong>Contract</strong> — fulfilling the subscription you purchased</td></tr>
+          <tr><td>Google AdMob advertising</td><td><strong>Consent</strong> — you choose to watch rewarded ads</td></tr>
+          <tr><td>Google Drive backup</td><td><strong>Consent</strong> — you explicitly sign in and enable backup</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:12px;">You have the right to lodge a complaint with your local data protection authority.</p>
+  </div>
+
+  <!-- 13. Changes -->
+  <div class="section" id="changes">
+    <div class="section-title">
+      <span class="icon">📝</span>
+      <h2>13. Changes to This Policy</h2>
+    </div>
+    <p>We may update this Privacy Policy from time to time. Changes will be posted at this URL with an updated <strong>Effective Date</strong>. For significant changes, we may provide in-app notification. Continued use of the app after changes constitutes acceptance of the revised policy.</p>
+  </div>
+
+  <!-- 14. Contact -->
+  <div class="section" id="contact">
+    <div class="section-title">
+      <span class="icon">📬</span>
+      <h2>14. Contact Us</h2>
+    </div>
+    <p>If you have any questions, concerns, or requests regarding this Privacy Policy or your data:</p>
+    <div class="contact-box">
+      <p>👤 <strong>Developer:</strong> Takladuck</p>
+      <p>📧 <strong>Email:</strong> <a href="mailto:developer.takladuck@gmail.com">developer.takladuck@gmail.com</a></p>
+      <p>🌐 <strong>Privacy Policy URL:</strong> <a href="https://sites.google.com/view/simpletracker-privacy-policy/home" target="_blank">sites.google.com/view/simpletracker-privacy-policy/home</a></p>
+    </div>
+  </div>
+
+</main>
+
+<!-- ═══════════ FOOTER ═══════════ -->
+<footer>
+  <p>© 2026 Takladuck · SimpleTracker · Last updated: August 23, 2026</p>
+  <p style="margin-top:4px;">This app is intended for users aged 18 and older.</p>
+</footer>
+
+</body>
+</html>
